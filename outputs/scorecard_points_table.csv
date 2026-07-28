@@ -1,0 +1,16 @@
+variable,bin,woe,points
+credit_score,<650,-1.3796,133
+credit_score,650-700,-0.839,149
+credit_score,700-750,-0.068,172
+credit_score,750-800,0.8868,200
+credit_score,800+,1.6167,222
+orig_ltv,<65,0.0989,179
+orig_ltv,65-80,0.0168,175
+orig_ltv,80-95,-0.0639,171
+orig_ltv,95+,-0.3511,156
+orig_dti,<30,0.6373,189
+orig_dti,30-36,0.1315,177
+orig_dti,36-43,-0.1034,172
+orig_dti,43+,-0.3173,167
+stress_test_pass,0,,174
+stress_test_pass,1,,175

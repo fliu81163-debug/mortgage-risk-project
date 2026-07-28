@@ -1,0 +1,17 @@
+# Raw and processed data are excluded due to Freddie Mac's data use agreement.
+# See README.md "Data Setup" section for download instructions.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Power BI cache files
+*.pbix.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
