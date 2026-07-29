@@ -2,7 +2,7 @@
 
 An end-to-end credit risk analysis project that builds a mortgage default prediction pipeline — feature engineering, scorecard modeling, machine learning benchmarking, an interactive dashboard, and interest rate stress testing — using Canadian-style regulatory rules (GDS/TDS, CMHC LTV tiers, OSFI B-20 stress test) applied to a real loan-level dataset.
 
-**Full results are documented in [`docs/Canadian_Mortgage_Default_Risk_Analysis_Final_Report.docx`](docs/Canadian_Mortgage_Default_Risk_Analysis_Final_Report.docx).** This README covers setup and a quick summary; see the final report for full analysis, discussion, and limitations.
+**Full results are documented in [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md).** This README covers setup and a quick summary; see the final report for full analysis, discussion, and limitations.
 
 ---
 
@@ -29,8 +29,10 @@ mortgage-risk-project/
 ├── notebooks/          # Sequential Python scripts, 01 through 13 (see Pipeline below)
 ├── outputs/            # Model outputs: scorecard tables, Power BI source data, stress test results
 ├── docs/
-│   ├── Canadian_Mortgage_Default_Risk_Analysis_Project_Plan.docx    # Original 8-week project plan
-│   └── Canadian_Mortgage_Default_Risk_Analysis_Final_Report.docx    # Full results, methodology, and discussion
+│   ├── PROJECT_PLAN.md
+    # Original 8-week project plan
+│   └── FINAL_REPORT.md
+  # Full results, methodology, and discussion
 ├── requirements.txt
 └── README.md
 ```
